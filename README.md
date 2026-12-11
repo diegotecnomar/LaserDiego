@@ -22,6 +22,10 @@ La configuración específica de Klipper para esta máquina todavía no está in
 
 ## Estado de la documentación
 
-Faltan por incorporar o verificar la lista de materiales, las dimensiones y el área de trabajo, las instrucciones de montaje y cableado, la configuración concreta de Klipper, el procedimiento de conexión con LightBurn y la licencia del diseño. El material de terceros conserva sus propias condiciones de uso; revisa su procedencia y licencia antes de redistribuirlo.
+Faltan por incorporar o verificar la lista de materiales, las dimensiones y el área de trabajo, las instrucciones de montaje y cableado, la configuración concreta de Klipper, el procedimiento de conexión con LightBurn. El material de terceros conserva sus propias condiciones de uso; revisa su procedencia y licencia antes de redistribuirlo.
 
 Antes de poner en marcha una cortadora láser, adapta la protección ocular y el cerramiento al láser instalado, utiliza extracción adecuada y verifica los sistemas de parada y seguridad de la máquina.
+
+## Licencia
+
+El diseño y la documentación originales de LaserDiego se ofrecen bajo [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional](LICENSE). Se permite compartir y adaptar el material con atribución, para fines no comerciales y compartiendo las adaptaciones bajo la misma licencia. Para usos comerciales, contacta con el titular de los derechos. Los componentes de terceros conservan sus propias licencias y derechos.
